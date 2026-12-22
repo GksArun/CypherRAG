@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+python-dotenv
+langchain-core
+langchain-text-splitters
+langchain-openai
+langchain-experimental
+neo4j
+streamlit
