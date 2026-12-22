@@ -135,24 +135,7 @@ for chunk in chunks:
 
 
 # ==========================================================
-# 7. Inspect the First Chunk
-# ==========================================================
-
-# Verify the extracted content and associated metadata
-if chunks:
-
-    print("\nFirst Chunk Content:")
-    print(chunks[0].page_content)
-
-    print("\nFirst Chunk Metadata:")
-    print(chunks[0].metadata)
-
-    print("\nFirst Chunk Length:")
-    print(len(chunks[0].page_content))
-
-
-# ==========================================================
-# 8. Initialize Large Language Model
+# 7. Initialize Large Language Model
 # ==========================================================
 
 # Initialize the OpenAI chat model for entity
@@ -169,7 +152,7 @@ print("Model Name:", MODEL_NAME)
 
 
 # ==========================================================
-# 9. Initialize LLM Graph Transformer
+# 8. Initialize LLM Graph Transformer
 # ==========================================================
 
 # Configure the graph transformer to extract only
@@ -193,7 +176,7 @@ graph_transformer = LLMGraphTransformer(
 print("Graph Transformer initialized successfully")
 
 # ==========================================================
-# 10. Convert Text Chunks into Graph Documents
+# 9. Convert Text Chunks into Graph Documents
 # ==========================================================
 
 # Validate the availability of text chunks
@@ -209,7 +192,7 @@ print("Total Graph Documents:", len(graph_documents))
 
 
 # ==========================================================
-# 13. Save Extracted Graph Documents
+# 10. Save Extracted Graph Documents
 # ==========================================================
 
 # Convert GraphDocument objects into JSON-compatible
@@ -238,7 +221,7 @@ print("Output File:", OUTPUT_FILE)
 
 
 # ==========================================================
-# 14. Display Graph Extraction Summary
+# 11. Display Graph Extraction Summary
 # ==========================================================
 
 # Calculate the total number of extracted nodes
